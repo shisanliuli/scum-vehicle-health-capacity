@@ -1,0 +1,62 @@
+[
+  {
+    "name": "SCUM-Vehicle-Health-2x.zip",
+    "label": "载具血量 ×2",
+    "sha256": "ad7697cc2131280a25fb76a7eedd015e146c995a7a996a36a62784d5c597c378",
+    "size": 498633
+  },
+  {
+    "name": "SCUM-Vehicle-Health-3x.zip",
+    "label": "载具血量 ×3",
+    "sha256": "9e1bcdf375b7371aaad85084d2c9942097fff358bab29f3e55b662ea4bcc4947",
+    "size": 498878
+  },
+  {
+    "name": "SCUM-Vehicle-Health-4x.zip",
+    "label": "载具血量 ×4",
+    "sha256": "ab3f81e532608d56e88f3d77a553dc666f5f351d5a1fa92299ea66a489f120ca",
+    "size": 498399
+  },
+  {
+    "name": "SCUM-Vehicle-Health-8x.zip",
+    "label": "载具血量 ×8",
+    "sha256": "6d4b79ceda80c926814d625f1a2bbdb7ef2ed90e9d4b90dd5d9a6bb1a797a66b",
+    "size": 498597
+  },
+  {
+    "name": "SCUM-Vehicle-Health-12x.zip",
+    "label": "载具血量 ×12",
+    "sha256": "b393a4cb49d37f2bbb4ca121506229aa32715db997484ffdce3846415e43a0da",
+    "size": 498784
+  },
+  {
+    "name": "SCUM-Vehicle-Capacity-2x-Weight-4x.zip",
+    "label": "载具储物格 ×2，承重 ×4",
+    "sha256": "e1228561626283af487eae409277848294b4cab1103b27c7bce5d6c1926187a0",
+    "size": 28680
+  },
+  {
+    "name": "SCUM-Vehicle-Capacity-3x-Weight-6x.zip",
+    "label": "载具储物格 ×3，承重 ×6",
+    "sha256": "a7d708b8afc6e7488fabf0569bc1f604dd7be10e1f606ce337fda3956cf63c7a",
+    "size": 28740
+  },
+  {
+    "name": "SCUM-Vehicle-Capacity-4x-Weight-8x.zip",
+    "label": "载具储物格 ×4，承重 ×8",
+    "sha256": "537d8821359b932e9a95fe7fc8fe3aef31f174bc6636771fa7ee8cfd20940bb1",
+    "size": 28694
+  },
+  {
+    "name": "SCUM-Vehicle-Capacity-8x-Weight-16x.zip",
+    "label": "载具储物格 ×8，承重 ×16",
+    "sha256": "a825f8f3b10359ab96bf799759be7db0cc47c8f92541e8fc554dfa4803c160d2",
+    "size": 28694
+  },
+  {
+    "name": "SCUM-Vehicle-Capacity-12x-Weight-24x.zip",
+    "label": "载具储物格 ×12，承重 ×24",
+    "sha256": "56c8797b76d8b90654fc156f0f7852106b54fb291f11d709a3a33f96af5996c8",
+    "size": 28693
+  }
+]
