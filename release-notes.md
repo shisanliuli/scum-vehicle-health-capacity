@@ -1,4 +1,4 @@
-首个公开版本，提供 5 个血量倍率和 5 个储物倍率。每个 ZIP 对应一个中文命名的 PAK。
+首个公开版本，提供 5 个血量倍率和 5 个储物倍率。每个下载 ZIP 只包含对应版本的 PAK。
 
 ### 血量
 
@@ -16,6 +16,6 @@
 - [载具储物格 ×8，承重 ×16](https://github.com/shisanliuli/scum-vehicle-health-capacity/releases/download/v1.0.0/SCUM-Vehicle-Capacity-8x-Weight-16x.zip)
 - [载具储物格 ×12，承重 ×24](https://github.com/shisanliuli/scum-vehicle-health-capacity/releases/download/v1.0.0/SCUM-Vehicle-Capacity-12x-Weight-24x.zip)
 
-同类倍率选一档。可以同时安装一个血量包和一个容量包。下载校验值见 Release 附件 `SHA256SUMS.txt`。
+同类倍率选一档。可以同时安装一个血量包和一个容量包。SHA-256 校验文件可从 Release 附件下载。
 
 发布包已完成资产字段与压缩包校验。游戏内表现尚未实测。
